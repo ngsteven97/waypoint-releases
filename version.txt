@@ -1,4 +1,4 @@
-tag=v13.1
+tag=v13.2
 type=stable
-note=New setup splash screen and added additional rail API key prompts
-built=2026-12-13 16:27:18
+note=Minified gzip-compressed webgui headers
+built=2026-12-13 16:47:03
