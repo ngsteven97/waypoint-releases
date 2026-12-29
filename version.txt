@@ -1,4 +1,4 @@
-tag=v13.5
-type=stable
-note=Updated OTA logic
-built=2026-12-29 11:27:47
+tag=v13.6-pre
+type=pre-release
+note=Updated OTA partition table logic
+built=2026-12-29 11:55:43
