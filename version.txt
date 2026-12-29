@@ -1,4 +1,4 @@
-tag=v13.3
+tag=v13.4
 type=stable
 note=Initial release of Waypoint Duo and bugfixes
-built=2026-12-29 00:40:15
+built=2026-12-29 11:09:30
