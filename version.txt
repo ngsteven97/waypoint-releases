@@ -1,4 +1,4 @@
-tag=v13.11
+tag=v13.12
 type=stable
-note=OTA Partition Table Updated
-built=2026-12-29 12:16:51
+note=Waypoint Duo Overhead Plane shapes added
+built=2026-12-30 18:42:52
